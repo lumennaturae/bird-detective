@@ -4,6 +4,10 @@ Learn the birds of Aotearoa New Zealand by their calls. No ads, no accounts, no 
 
 For Android. Download [bird-detective.apk](https://github.com/lumennaturae/bird-detective/releases/latest/download/bird-detective.apk) (216 MB).
 
+<img src="pictures/bird-1.webp" width="31%" alt="Bird Detective, screenshot 1">
+<img src="pictures/bird-2.webp" width="31%" alt="Bird Detective, screenshot 2">
+<img src="pictures/bird-3.webp" width="31%" alt="Bird Detective, screenshot 3">
+
 ## How to install it
 
 1. **Samsung only:** turn off Auto Blocker first. Settings, Security and privacy, Auto Blocker.
@@ -21,5 +25,9 @@ Add `https://github.com/lumennaturae/bird-detective` to [Obtainium](https://gith
 ## For the careful
 
 Every version is signed with the same key. SHA-256 of its certificate: `528d290a81693a6f04abac39ee92cb64a9bf2c01a052f05e8bbf1709c6e32a93`
+
+## Credits for the pictures
+
+The birds in the pictures of Bird Detective are drawn from photos by Andreas Trepte (CC BY-SA 2.5), Bernard Spragg. NZ from Christchurch, New Zealand (CC0), Charles J. Sharp (CC BY-SA 4.0), Dion Art (CC BY-SA 4.0), doug mak from San Francisco (CC BY-SA 2.0), Giles Laurent (CC BY-SA 4.0), Jacqui Geux (CC BY 4.0), Michael Berardozzi (CC BY 4.0), Possums' End (CC BY 4.0), rBirdy (CC BY 4.0), Rhododendrites (CC BY-SA 4.0), Saryu Mae 前 朝琉 (CC BY 4.0). Each drawing carries the licence of its photo; the links are in the app, under For grown-ups. Everything else in the app is credited in the app.
 
 Made in Aotearoa by Lumen Naturae. hello@lumennaturae.org
