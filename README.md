@@ -4,9 +4,7 @@ Learn the birds of Aotearoa New Zealand by their calls. No ads, no accounts, no 
 
 For Android. Download [bird-detective.apk](https://github.com/lumennaturae/bird-detective/releases/latest/download/bird-detective.apk) (216 MB).
 
-<img src="pictures/bird-1.webp" width="31%" alt="Bird Detective, screenshot 1">
-<img src="pictures/bird-2.webp" width="31%" alt="Bird Detective, screenshot 2">
-<img src="pictures/bird-3.webp" width="31%" alt="Bird Detective, screenshot 3">
+<p><img src="pictures/bird-1.webp" width="31%" alt="Bird Detective, screenshot 1"> <img src="pictures/bird-2.webp" width="31%" alt="Bird Detective, screenshot 2"> <img src="pictures/bird-3.webp" width="31%" alt="Bird Detective, screenshot 3"></p>
 
 ## How to install it
 
