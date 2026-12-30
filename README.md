@@ -4,7 +4,7 @@ What is that bird? Hold up your phone, listen for ten seconds and find out. Bird
 
 Free, with no ads, no accounts and no tracking.
 
-For Android. Download [bird-detective.apk](https://github.com/lumennaturae/bird-detective/releases/latest/download/bird-detective.apk) (216 MB).
+For Android phones and tablets. Download [bird-detective.apk](https://github.com/lumennaturae/bird-detective/releases/latest/download/bird-detective.apk) (216 MB).
 
 <p><img src="pictures/bird-1.webp" width="31%" alt="Bird Detective, screenshot 1"> <img src="pictures/bird-2.webp" width="31%" alt="Bird Detective, screenshot 2"> <img src="pictures/bird-3.webp" width="31%" alt="Bird Detective, screenshot 3"></p>
 
@@ -20,7 +20,7 @@ For Android. Download [bird-detective.apk](https://github.com/lumennaturae/bird-
 
 ## Good to know
 
-Needs Android 8 or newer. It’s good at naming birds, but it can be wrong. So can your uncle. The microphone is on only after a tap, and a red label shows it. Please don’t play calls to wild birds: practise at home, then go out and just listen. The recogniser is based on BirdNET, by the K. Lisa Yang Center for Conservation Bioacoustics at the Cornell Lab of Ornithology and Chemnitz University of Technology. They do not endorse this app.
+For phones and tablets with Android 8 or newer. It’s good at naming birds, but it can be wrong. So can your uncle. The microphone is on only after a tap, and a red label shows it. Please don’t play calls to wild birds: practise at home, then go out and just listen. The recogniser is based on BirdNET, by the K. Lisa Yang Center for Conservation Bioacoustics at the Cornell Lab of Ornithology and Chemnitz University of Technology. They do not endorse this app.
 
 ## How to install it
 
