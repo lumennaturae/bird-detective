@@ -4,7 +4,7 @@ What is that bird? Hold up your phone, listen for ten seconds and find out. Bird
 
 Free, with no ads, no accounts and no tracking.
 
-For Android phones and tablets. Download [bird-detective.apk](https://github.com/lumennaturae/bird-detective/releases/latest/download/bird-detective.apk) (216 MB).
+For Android phones and tablets. Download [bird-detective.apk](https://github.com/lumennaturae/bird-detective/releases/latest/download/bird-detective.apk) (217 MB).
 
 <p><img src="pictures/bird-1.webp" width="31%" alt="Bird Detective, screenshot 1"> <img src="pictures/bird-2.webp" width="31%" alt="Bird Detective, screenshot 2"> <img src="pictures/bird-3.webp" width="31%" alt="Bird Detective, screenshot 3"></p>
 
